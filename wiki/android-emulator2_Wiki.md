@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-android-emulator2 Component Wiki
+# SigmaOS-android-emulator Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-android-emulator2 provides Android emulator profile manager with device specs and CPU architecture options for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS integration for Android emulator: package management, config deployment, and CLI helpers
 
-## Principles
-- Single Responsibility
-- SigmaOS-android-emulator2 Abstraction
-- Fail-Fast on SigmaOS-android-emulator2 Initialization Errors
-- Deterministic SigmaOS-android-emulator2 Setup
-- Clear Abstraction Over SigmaOS-android-emulator2 APIs
-- Composition over Inheritance for SigmaOS-android-emulator2 extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-android-emulator2 follows a SigmaOS-android-emulator2 pattern:
-- **SigmaOS-android-emulator2 Core**: Provides SigmaOS-android-emulator2 support, SigmaOS-android-emulator2 management, and SigmaOS-android-emulator2 tracking
-- **Management**: Supports SigmaOS-android-emulator2 management, SigmaOS-android-emulator2 configuration, and SigmaOS-android-emulator2 lifecycle
-- **Tracking**: Supports SigmaOS-android-emulator2 status, SigmaOS-android-emulator2 tracking, and SigmaOS-android-emulator2 lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-android-emulator2 configurations or unsupported SigmaOS-android-emulator2 types
+- **Provides:** app-manager:android-emulator
+- **Maturity:** Implemented
+- **Language:** shell
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-android-emulator2 by given configuration
--  - Register a SigmaOS-android-emulator2 by given name
--  - Get SigmaOS-android-emulator2 status and SigmaOS-android-emulator2 availability
--  - Track SigmaOS-android-emulator2 management and SigmaOS-android-emulator2 tracking
-- Error types for SigmaOS-android-emulator2 failure scenarios or unsupported SigmaOS-android-emulator2 types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-android-emulator2 configuration
-2. **Act**: Execute the code under test (SigmaOS-android-emulator2 init, SigmaOS-android-emulator2 management)
-3. **Assert**: Verify the expected SigmaOS-android-emulator2 results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-android-emulator-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-android-emulator2 initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-android-emulator2 failure scenarios
-- Unit tests provided for SigmaOS-android-emulator2 management and configuration
-- Integration tests for full SigmaOS-android-emulator2 system with actual SigmaOS-android-emulator2 integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-android-emulator2 types
-- Expand SigmaOS-android-emulator2 capabilities (SigmaOS-android-emulator2 features, SigmaOS-android-emulator2 configurations, SigmaOS-android-emulator2 tracking)
-- Add lifecycle features (SigmaOS-android-emulator2 tracking, SigmaOS-android-emulator2 lifecycle, SigmaOS-android-emulator2 propagation)
-- Create integration tests with actual SigmaOS-android-emulator2 systems and SigmaOS-android-emulator2 integration
-- Implement SigmaOS-android-emulator2 persistence and SigmaOS-android-emulator2 state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
