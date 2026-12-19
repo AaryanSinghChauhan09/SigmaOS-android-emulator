@@ -1,6 +1,6 @@
 ---
 name: sigmaos-android-emulator-maintenance
-description: Maintain SigmaOS-android-emulator (system): SigmaOS integration for Android emulator: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-android-emulator (system): SigmaOS integration for Android emulator: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-android-emulator Maintenance & Parity Skill
