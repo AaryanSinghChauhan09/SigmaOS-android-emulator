@@ -4,7 +4,7 @@ SigmaOS integration for Android emulator: package management, config deployment,
 
 ## Component contract
 
-- **Provides:** app-manager:android-emulator
+- **Provides:** `app-manager:android-emulator`
 - **Maturity:** Implemented
 - **Language:** shell
 
