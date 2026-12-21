@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-android-emulator
 - **Description:** SigmaOS integration for Android emulator: package management, config deployment, and CLI helpers.
-- **Implementation:** No source files detected (meta/docs only)
+- **Implementation:** 2 shell script(s), ~99 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: correct build/test gates for non-Rust component (2026-12-21)
+- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
