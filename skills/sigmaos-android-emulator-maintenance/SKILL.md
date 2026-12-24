@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-android-emulator` code, tests, manife
 |-------|-------|
 | **Name** | `SigmaOS-android-emulator` |
 | **Kebab** | `android-emulator` |
-| **Description** | SigmaOS integration for Android emulator: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for Android emulator: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

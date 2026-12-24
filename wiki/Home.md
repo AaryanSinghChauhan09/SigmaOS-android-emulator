@@ -1,10 +1,10 @@
 # SigmaOS-android-emulator
 
-SigmaOS integration for Android emulator: package management, config deployment, and CLI helpers.
+Integration for Android emulator: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-android-emulator` — SigmaOS integration for Android emulator: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-android-emulator` — Integration for Android emulator: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 

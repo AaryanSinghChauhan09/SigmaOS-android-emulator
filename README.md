@@ -1,6 +1,6 @@
 # SigmaOS-android-emulator
 
-- **Description:** SigmaOS integration for Android emulator: package management, config deployment, and CLI helpers.
+- **Description:** Integration for Android emulator: package management, config deployment, and CLI helpers.
 - **Language:** shell · **Maturity:** Implemented
 - **Implementation:** No source files detected yet (meta/docs scaffold)
 - **Tests:** none detected
